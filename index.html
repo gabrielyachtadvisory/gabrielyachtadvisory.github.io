@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabriel Yacht Advisory | Yacht Sales & Acquisition</title>
+
+    <meta name="description" content="Gabriel Yacht Advisory — yacht sales and acquisition advisory focused on connecting West African clients with the international yacht market.">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Georgia, "Times New Roman", serif;
+            color: #17212b;
+            background: #f7f5f0;
+            line-height: 1.7;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 7%;
+            background: #ffffff;
+            border-bottom: 1px solid #e5e2dc;
+        }
+
+        .logo {
+            font-size: 20px;
+            letter-spacing: 2px;
+            font-weight: bold;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #17212b;
+            margin-left: 24px;
+            font-size: 14px;
+        }
+
+        .hero {
+            min-height: 78vh;
+            display: flex;
+            align-items: center;
+            padding: 80px 7%;
+            background:
+                linear-gradient(rgba(10, 25, 35, 0.65), rgba(10, 25, 35, 0.65)),
+                url("https://images.unsplash.com/photo-1567899378494-47b22a2ae96a?auto=format&fit=crop&w=1800&q=85")
+                center/cover;
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 760px;
+        }
+
+        .eyebrow {
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            font-size: 12px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: clamp(48px, 8vw, 86px);
+            line-height: 1.02;
+            margin-bottom: 28px;
+        }
+
+        .hero p {
+            max-width: 650px;
+            font-size: 20px;
+            margin-bottom: 35px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 14px 26px;
+            background: white;
+            color: #17212b;
+            text-decoration: none;
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        section {
+            padding: 90px 7%;
+        }
+
+        .intro {
+            max-width: 850px;
+        }
+
+        .intro h2,
+        .services h2,
+        .about h2,
+        .contact h2 {
+            font-size: 42px;
+            margin-bottom: 22px;
+        }
+
+        .intro p {
+            font-size: 19px;
+        }
+
+        .services {
+            background: white;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 45px;
+        }
+
+        .service {
+            padding: 35px;
+            border: 1px solid #dedbd4;
+            background: #faf9f6;
+        }
+
+        .service h3 {
+            font-size: 23px;
+            margin-bottom: 15px;
+        }
+
+        .service p {
+            font-family: Arial, sans-serif;
+            font-size: 15px;
+            color: #4d5861;
+        }
+
+        .about {
+            background: #17212b;
+            color: white;
+        }
+
+        .about-content {
+            max-width: 800px;
+        }
+
+        .about p {
+            font-size: 18px;
+        }
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact p {
+            max-width: 650px;
+            margin: 0 auto 30px;
+            font-family: Arial, sans-serif;
+            color: #4d5861;
+        }
+
+        .contact-button {
+            display: inline-block;
+            padding: 15px 28px;
+            background: #17212b;
+            color: white;
+            text-decoration: none;
+            font-family: Arial, sans-serif;
+            letter-spacing: 1px;
+        }
+
+        footer {
+            padding: 30px 7%;
+            background: #111920;
+            color: #b9c0c5;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+        }
+
+        @media (max-width: 800px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .service-grid {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 65px 7%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">GABRIEL YACHT ADVISORY</div>
+
+    <div>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <div class="eyebrow">West Africa · International Yachting</div>
+
+        <h1>Yacht Sales & Acquisition Advisory</h1>
+
+        <p>
+            Connecting prospective West African clients with the international yacht market
+            through research, sourcing and relationships with established marine professionals.
+        </p>
+
+        <a class="button" href="#contact">Start a Conversation</a>
+    </div>
+</section>
+
+<section>
+    <div class="intro">
+        <h2>A bridge to the international yacht market.</h2>
+
+        <p>
+            Gabriel Yacht Advisory is developing a specialist focus on yacht sales and
+            acquisition, with an emphasis on helping prospective clients in West Africa
+            navigate the international yacht market.
+        </p>
+    </div>
+</section>
+
+<section class="services" id="services">
+    <h2>Our Focus</h2>
+
+    <div class="service-grid">
+
+        <div class="service">
+            <h3>Yacht Acquisition</h3>
+
+            <p>
+                Researching yachts and helping prospective buyers understand available
+                opportunities in the international market.
+            </p>
+        </div>
+
+        <div class="service">
+            <h3>Yacht Sales</h3>
+
+            <p>
+                Developing relationships with yacht owners and established brokerage
+                professionals to facilitate potential sales opportunities.
+            </p>
+        </div>
+
+        <div class="service">
+            <h3>Market Advisory</h3>
+
+            <p>
+                Providing market research, yacht comparisons and introductions to
+                established marine professionals where appropriate.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+    <div class="about-content">
+        <h2>About Gabriel</h2>
+
+        <p>
+            Gabriel is developing Gabriel Yacht Advisory from Nigeria with a long-term
+            focus on connecting West African clients with the wider international yachting
+            industry.
+        </p>
+
+        <br>
+
+        <p>
+            The focus is on learning the market, building trusted professional relationships
+            and developing a network of established yacht brokers and marine specialists
+            internationally.
+        </p>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Start a Conversation</h2>
+
+    <p>
+        For yacht enquiries, acquisition discussions or professional opportunities,
+        please get in touch.
+    </p>
+
+    <a class="contact-button" href="mailto:gabrielyachtadvisory@gmail.com">
+        Contact Gabriel
+    </a>
+</section>
+
+<footer>
+    © 2026 Gabriel Yacht Advisory. All rights reserved.
+</footer>
+
+</body>
+</html>
